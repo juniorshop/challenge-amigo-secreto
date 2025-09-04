@@ -109,8 +109,8 @@ function sortearAmigo(){
         console.log(nomeSorteado); // Exibe o nome selec
 		exibirTextoNaTela('h3', mensagemAmigoSecreto);
 	} else {
-        //let mensagemAmigoSecreto = `Não existe mais nomes para serem sorteados. Adicionar novos nomes para sortear`;
-        let mensagemAmigoSecreto = `Não existe mais nomes para serem sorteados.`;
+        //let mensagemAmigoSecreto = `Não existe nomes para serem sorteados. Adicionar novos nomes para sortear`;
+        let mensagemAmigoSecreto = `Não existe nomes para serem sorteados. Adicionar novos nomes`;
 		exibirTextoNaTela('h3', mensagemAmigoSecreto);
     }
 }
